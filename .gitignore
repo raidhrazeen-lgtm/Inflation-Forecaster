@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Large data files (add these manually or via Git LFS)
+mm23.csv
+mm23.xlsx
+series-041225.xls
+*.xls
+*.xlsx
+
+# Data directory (keep structure, exclude large files)
+data/*.csv
+!data/macro/*.csv
+# Keep macro sample files but users should replace them
+data/cpi_categories.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# Model checkpoints (if any)
+*.h5
+*.pkl
+*.model
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
